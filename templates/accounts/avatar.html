@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+
+{% block main %}
+<nav class="navbar navbar-light bg-dark static-top" id="mainNav">
+    <br>
+    <br>
+</nav>
+<br>
+<br>
+<br>
+<br>
+
+<form method="POST" enctype="multipart/form-data">
+{% if user.avatar.imagen.url %}
+
+    <span>Tu avatar actual:</span>
+    <img style="height: 60px" src="{{ user.avatar.imagen.url }}" alt="">
+
+{% endif %}
+    {% csrf_token %}
+    {{ form.as_p }}
+    <input type="submit" value="Cambiar Avatar">
+
+</form>
+{% endblock %}
