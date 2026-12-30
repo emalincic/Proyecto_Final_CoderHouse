@@ -56,4 +56,4 @@ Los casos de prueba manuales están en [`Casos de Prueba.xlsx`](Casos%20de%20Pru
 
 ## Autor
 
-Emanuel Lincic · [LinkedIn](https://www.linkedin.com/in/emanuel-lincic-06805a276)
+Emanuel Lincic · [LinkedIn](https://www.linkedin.com/in/emanuel-lincic/)
